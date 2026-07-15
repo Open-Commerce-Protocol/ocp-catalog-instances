@@ -1,0 +1,21 @@
+{
+  "name": "@ocp-catalog/ocp-activity-core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "build": "bun build src/index.ts --outdir dist --target bun",
+    "lint": "tsc -p tsconfig.json --noEmit",
+    "test": "bun test --pass-with-no-tests"
+  },
+  "dependencies": {
+    "@ocp-catalog/activity-db": "workspace:*",
+    "@ocp-catalog/ocp-activity-schema": "^0.2.1",
+    "@ocp-catalog/shared": "^0.2.1",
+    "drizzle-orm": "^0.44.7"
+  }
+}

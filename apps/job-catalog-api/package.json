@@ -1,0 +1,30 @@
+{
+  "name": "@ocp-catalog/job-catalog-api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "cd ../.. && bun --watch apps/job-catalog-api/src/index.ts",
+    "start": "cd ../.. && bun apps/job-catalog-api/src/index.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "build": "bun build src/index.ts --outdir dist --target bun",
+    "lint": "tsc -p tsconfig.json --noEmit",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@elysiajs/cors": "^1.3.3",
+    "@ocp-catalog/auth-core": "workspace:*",
+    "@ocp-catalog/activity-db": "workspace:*",
+    "@ocp-catalog/catalog-core": "workspace:*",
+    "@ocp-catalog/catalog-db": "workspace:*",
+    "@ocp-catalog/config": "workspace:*",
+    "@ocp-catalog/ocp-activity-core": "workspace:*",
+    "@ocp-catalog/ocp-activity-schema": "^0.2.1",
+    "@ocp-catalog/ocp-schema": "^0.2.1",
+    "@ocp-catalog/shared": "^0.2.1",
+    "drizzle-orm": "^0.44.7",
+    "elysia": "^1.3.22",
+    "postgres": "^3.4.7",
+    "zod": "^4.1.12"
+  }
+}

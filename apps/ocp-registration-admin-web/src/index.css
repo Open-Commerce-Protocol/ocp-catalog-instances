@@ -1,0 +1,48 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-registration-bg: #0a0f12;
+  --color-registration-surface: #10191e;
+  --color-registration-panel: #142127;
+  --color-registration-border: #213138;
+  --color-registration-text: #ecf2ef;
+  --color-registration-muted: #89a19a;
+  --color-registration-cyan: #76e4d5;
+  --color-registration-amber: #f3bf67;
+  --color-registration-rose: #f57b7b;
+  --color-registration-lime: #acd96f;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  --font-sans: "Segoe UI", Helvetica, Arial, sans-serif;
+}
+
+html, body, #root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top left, rgba(118, 228, 213, 0.08), transparent 28%),
+    radial-gradient(circle at top right, rgba(243, 191, 103, 0.06), transparent 24%),
+    linear-gradient(180deg, #0a0f12 0%, #0d1418 100%);
+  color: var(--color-registration-text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.registration-panel {
+  background: linear-gradient(180deg, rgba(20, 33, 39, 0.92) 0%, rgba(15, 24, 29, 0.96) 100%);
+  border: 1px solid var(--color-registration-border);
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.24);
+}
+
+.registration-grid {
+  background-image:
+    linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.registration-mono {
+  font-family: var(--font-mono);
+}

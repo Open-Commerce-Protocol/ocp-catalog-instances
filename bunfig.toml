@@ -1,0 +1,5 @@
+# Resolve the published OCP protocol packages from the public npm registry.
+# The @ocp-catalog scope is pinned so installs work regardless of a user's
+# default registry (e.g. a local mirror). No auth token here — these are public.
+[install.scopes]
+"@ocp-catalog" = "https://registry.npmjs.org"
